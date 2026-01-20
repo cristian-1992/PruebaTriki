@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>3 en Raya</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Triki</h1>
+
+    <p id="turno">Turno del jugador X</p>
+
+    <div id="tablero">
+        <!-- Las 9 casillas -->
+        <div class="casilla" data-index="0"></div>
+        <div class="casilla" data-index="1"></div>
+        <div class="casilla" data-index="2"></div>
+        <div class="casilla" data-index="3"></div>
+        <div class="casilla" data-index="4"></div>
+        <div class="casilla" data-index="5"></div>
+        <div class="casilla" data-index="6"></div>
+        <div class="casilla" data-index="7"></div>
+        <div class="casilla" data-index="8"></div>
+    </div>
+
+    <div id="marcador">
+        <p>Jugador X: <span id="puntosX">0</span></p>
+        <p>Jugador O: <span id="puntosO">0</span></p>
+    </div>
+
+    <button id="reiniciar">Reiniciar partida</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
